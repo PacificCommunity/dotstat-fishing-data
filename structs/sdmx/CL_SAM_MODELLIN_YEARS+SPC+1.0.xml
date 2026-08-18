@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>CL_SAM_MODELLIN_YEARS</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:Codelists>
+      <str:Codelist agencyID="SPC" id="CL_SAM_MODELLIN_YEARS" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SPC:CL_SAM_MODELLIN_YEARS(1.0)" version="1.0">
+        <com:Name xml:lang="en">Codelist for modelling years in SAM CATCH dataflows</com:Name>
+        <com:Name xml:lang="fr">Liste de codes pour les années de modélisation dans les flux de données fondées sur la gestion de l’évaluation des stocks en fonction des prises</com:Name>
+      <str:Code id="2023">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">10</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">10</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">2023</com:Name>
+        <com:Name xml:lang="fr">2023</com:Name>
+      </str:Code>
+      <str:Code id="2024">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">20</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">20</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">2024</com:Name>
+        <com:Name xml:lang="fr">2024</com:Name>
+      </str:Code>
+      <str:Code id="2025">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">30</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">30</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">2025</com:Name>
+        <com:Name xml:lang="fr">2025</com:Name>
+      </str:Code>
+      </str:Codelist>
+    </str:Codelists>
+  </mes:Structures>
+</mes:Structure>
+

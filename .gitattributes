@@ -1,0 +1,4 @@
+# Normalise line endings in the repository regardless of the platform a
+# checkout lives on. Without this, a checkout on the Windows filesystem
+# shows every text file as fully rewritten.
+* text=auto

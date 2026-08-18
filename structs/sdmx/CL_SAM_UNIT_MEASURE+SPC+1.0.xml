@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>CL_SAM_UNIT_MEASURE</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:Codelists>
+      <str:Codelist agencyID="SPC" id="CL_SAM_UNIT_MEASURE" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SPC:CL_SAM_UNIT_MEASURE(1.0)" version="1.0">
+        <com:Name xml:lang="en">Unit of measures for fish stocktake assessment modelling dataflows</com:Name>
+        <com:Name xml:lang="fr">Unités de mesure pour les flux de données fondées sur la modélisation de l’évaluation des stocks de poissons</com:Name>
+      <str:Code id="T">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">10</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">10</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">tonnes</com:Name>
+        <com:Name xml:lang="fr">tonnes</com:Name>
+      </str:Code>
+      <str:Code id="Q">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">20</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">20</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">model quantity</com:Name>
+        <com:Name xml:lang="fr">quantité dans le modèle</com:Name>
+      </str:Code>
+      <str:Code id="I">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">30</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">30</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">instantaneous rate</com:Name>
+        <com:Name xml:lang="fr">taux instantané</com:Name>
+      </str:Code>
+      <str:Code id="NI">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">40</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">40</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">number of individuals</com:Name>
+        <com:Name xml:lang="fr">nombre d’individus</com:Name>
+      </str:Code>
+      <str:Code id="NR">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">50</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">50</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">number of recruits</com:Name>
+        <com:Name xml:lang="fr">nombre de recrues</com:Name>
+      </str:Code>
+      <str:Code id="R">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">60</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">60</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">ratio</com:Name>
+        <com:Name xml:lang="fr">ratio</com:Name>
+      </str:Code>
+      </str:Codelist>
+    </str:Codelists>
+  </mes:Structures>
+</mes:Structure>
+

@@ -39,11 +39,22 @@ vignettes/*.pdf
 # R Environment Variables
 .Renviron
 
-# pkgdown site
-docs/
+# pkgdown site. Excluding the contents rather than the directory itself, so
+# that hand-written documentation below can be re-included.
+docs/*
+!docs/superpowers/
+!docs/metadata/
+
+# Cached TAF downloads (see taf_cache_dir in src/functions.R)
+.cache/
+
+# Combined output. Derivable by concatenating the per-assessment files, and
+# large enough that tracking it as well would bloat the repository.
+data/DF_SAM_CATCH_all.csv
 
 # translation temp files
 po/*~
 
 # RStudio Connect folder
 rsconnect/
+upload/

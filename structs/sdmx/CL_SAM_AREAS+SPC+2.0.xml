@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>CL_SAM_AREAS</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:Codelists>
+      <str:Codelist agencyID="SPC" id="CL_SAM_AREAS" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SPC:CL_SAM_AREAS(2.0)" version="2.0">
+        <com:Name xml:lang="en">Codelist for fish stocktake modelling areas</com:Name>
+        <com:Name xml:lang="fr">Liste de codes pour la modélisation visant à dresser le bilan des stocks de poissons – Zones</com:Name>
+      <str:Code id="2023_YFT">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">10</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">10</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Yellowfin Tuna modelling areas 2023</com:Name>
+        <com:Name xml:lang="fr">Zones de modélisation du thon jaune, 2023</com:Name>
+      </str:Code>
+      <str:Code id="2023_BET">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">20</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">20</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Bigeye Tuna modelling areas 2023</com:Name>
+        <com:Name xml:lang="fr">Zones de modélisation du thon obèse, 2023</com:Name>
+      </str:Code>
+      <str:Code id="2024_ALB">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">30</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">30</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Albacore Tuna modelling areas 2024</com:Name>
+        <com:Name xml:lang="fr">Zones de modélisation du germon, 2024</com:Name>
+      </str:Code>
+      <str:Code id="2025_SKJ">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">40</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">40</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Skipjack Tuna modelling areas 2025</com:Name>
+        <com:Name xml:lang="fr">Zones de modélisation du listao, 2025</com:Name>
+      </str:Code>
+      <str:Code id="2025_SWO">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">50</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">50</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Swordfish modelling areas 2025</com:Name>
+        <com:Name xml:lang="fr">Zones de modélisation de l’espadon, 2025</com:Name>
+      </str:Code>
+      <str:Code id="2023_BET_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">60</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">60</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 1 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 1 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">70</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">70</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 2 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 2 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">80</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">80</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 3 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 3 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">90</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">90</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 4 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 4 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">100</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">100</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 5 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 5 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">110</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">110</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 6 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 6 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">120</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">120</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 7 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 7 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">130</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">130</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 8 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 8 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_9">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">140</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">140</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 9 (2023 - BET)</com:Name>
+        <com:Name xml:lang="fr">Zone 9 (2023 – Thon obèse)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">150</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">150</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 1 (2023 - YFT)</com:Name>
+        <com:Name xml:lang="fr">Zone 1 (2023 – Thon jaune)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">160</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">160</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 2 (2023 - YFT)</com:Name>
+        <com:Name xml:lang="fr">Zone 2 (2023 – Thon jaune)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">170</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">170</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 3 (2023 - YFT)</com:Name>
+        <com:Name xml:lang="fr">Zone 3 (2023 – Thon jaune)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">180</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">180</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 4 (2023 - YFT)</com:Name>
+        <com:Name xml:lang="fr">Zone 4 (2023 – Thon jaune)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">190</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">190</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 5 (2023 - YFT)</com:Name>
+        <com:Name xml:lang="fr">Zone 5 (2023 – Thon jaune)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">200</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">200</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 1 (2024 - ALB)</com:Name>
+        <com:Name xml:lang="fr">Zone 1 (2024 – Germon)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">210</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">210</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 2 (2024 - ALB)</com:Name>
+        <com:Name xml:lang="fr">Zone 2 (2024 – Germon)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">220</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">220</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 1 (2025 - SKJ)</com:Name>
+        <com:Name xml:lang="fr">Zone 1 (2025 – Listao)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">230</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">230</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 2 (2025 - SKJ)</com:Name>
+        <com:Name xml:lang="fr">Zone 2 (2025 – Listao)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">240</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">240</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 3 (2025 - SKJ)</com:Name>
+        <com:Name xml:lang="fr">Zone 3 (2025 – Listao)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">250</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">250</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 4 (2025 - SKJ)</com:Name>
+        <com:Name xml:lang="fr">Zone 4 (2025 – Listao)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">260</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">260</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 5 (2025 - SKJ)</com:Name>
+        <com:Name xml:lang="fr">Zone 5 (2025 – Listao)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">270</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">270</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 6 (2025 - SKJ)</com:Name>
+        <com:Name xml:lang="fr">Zone 6 (2025 – Listao)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">280</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">280</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 7 (2025 - SKJ)</com:Name>
+        <com:Name xml:lang="fr">Zone 7 (2025 – Listao)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">290</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">290</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 8 (2025 - SKJ)</com:Name>
+        <com:Name xml:lang="fr">Zone 8 (2025 – Listao)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">300</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">300</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 1 (2025 - SWO)</com:Name>
+        <com:Name xml:lang="fr">Zone 1 (2025 – Espadon)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">310</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">310</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Area 2 (2025 - SWO)</com:Name>
+        <com:Name xml:lang="fr">Zone 2 (2025 – Espadon)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="_T">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">320</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">320</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Total</com:Name>
+        <com:Name xml:lang="fr">Total</com:Name>
+      </str:Code>
+      </str:Codelist>
+    </str:Codelists>
+  </mes:Structures>
+</mes:Structure>
+

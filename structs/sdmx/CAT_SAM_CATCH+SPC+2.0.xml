@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>CAT_SAM_CATCH</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:Categorisations>
+      <str:Categorisation agencyID="SPC" id="CAT_SAM_CATCH" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.categoryscheme.Categorisation=SPC:CAT_SAM_CATCH(2.0)" version="2.0">
+        <com:Name xml:lang="en">Category 'SPC:CAS_COM_TOPIC(1.0).IND' linking to Dataflow 'SPC:DF_SAM_CATCH(2.0)'</com:Name>
+        <str:Source>
+          <Ref id="DF_SAM_CATCH" version="2.0" agencyID="SPC" package="datastructure" class="Dataflow"/>
+        </str:Source>
+        <str:Target>
+          <Ref id="IND" maintainableParentID="CAS_COM_TOPIC" maintainableParentVersion="1.0" agencyID="SPC" package="categoryscheme" class="Category"/>
+        </str:Target>
+      </str:Categorisation>
+    </str:Categorisations>
+  </mes:Structures>
+</mes:Structure>
+
