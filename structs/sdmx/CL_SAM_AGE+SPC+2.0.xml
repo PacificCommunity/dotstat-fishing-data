@@ -1,0 +1,756 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>CL_SAM_AGE</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:Codelists>
+      <str:Codelist agencyID="SPC" id="CL_SAM_AGE" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SPC:CL_SAM_AGE(2.0)" version="2.0">
+        <com:Name xml:lang="en">Age of fish for SAM dataflows</com:Name>
+        <com:Name xml:lang="fr">Âge des poissons pour les flux de données relatives à la gestion de l’évaluation des stocks</com:Name>
+      <str:Code id="_T">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">10</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">10</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Total</com:Name>
+        <com:Name xml:lang="fr">Total</com:Name>
+      </str:Code>
+      <str:Code id="Q1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">20</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">20</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 1 quarter</com:Name>
+        <com:Name xml:lang="fr">Âge 1 trimestre</com:Name>
+      </str:Code>
+      <str:Code id="Q2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">30</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">30</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 2 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 2 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">40</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">40</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 3 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 3 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">50</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">50</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 4 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 4 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">60</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">60</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 5 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 5 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">70</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">70</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 6 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 6 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">80</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">80</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 7 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 7 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">90</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">90</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 8 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 8 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q9">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">100</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">100</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 9 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 9 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q10">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">110</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">110</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 10 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 10 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q11">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">120</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">120</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 11 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 11 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q12">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">130</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">130</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 12 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 12 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q13">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">140</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">140</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 13 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 13 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q14">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">150</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">150</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 14 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 14 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q15">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">160</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">160</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 15 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 15 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q16">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">170</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">170</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 16 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 16 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q17">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">180</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">180</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 17 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 17 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q18">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">190</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">190</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 18 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 18 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q19">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">200</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">200</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 19 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 19 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q20">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">210</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">210</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 20 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 20 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q21">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">220</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">220</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 21 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 21 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q22">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">230</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">230</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 22 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 22 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q23">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">240</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">240</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 23 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 23 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q24">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">250</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">250</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 24 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 24 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q25">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">260</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">260</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 25 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 25 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q26">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">270</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">270</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 26 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 26 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q27">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">280</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">280</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 27 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 27 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q28">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">290</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">290</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 28 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 28 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q29">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">300</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">300</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 29 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 29 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q30">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">310</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">310</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 30 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 30 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q31">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">320</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">320</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 31 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 31 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q32">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">330</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">330</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 32 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 32 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q33">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">340</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">340</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 33 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 33 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q34">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">350</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">350</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 34 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 34 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q35">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">360</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">360</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 35 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 35 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q36">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">370</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">370</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 36 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 36 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q37">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">380</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">380</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 37 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 37 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q38">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">390</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">390</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 38 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 38 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q39">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">400</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">400</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 39 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 39 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Q40">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">410</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">410</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 40 quarters</com:Name>
+        <com:Name xml:lang="fr">Âge 40 trimestres</com:Name>
+      </str:Code>
+      <str:Code id="Y0">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">420</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">420</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 0 years</com:Name>
+        <com:Name xml:lang="fr">Âge 0 an</com:Name>
+      </str:Code>
+      <str:Code id="Y1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">430</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">430</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 1 year</com:Name>
+        <com:Name xml:lang="fr">Âge 1 an</com:Name>
+      </str:Code>
+      <str:Code id="Y2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">440</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">440</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 2 years</com:Name>
+        <com:Name xml:lang="fr">Âge 2 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">450</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">450</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 3 years</com:Name>
+        <com:Name xml:lang="fr">Âge 3 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">460</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">460</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 4 years</com:Name>
+        <com:Name xml:lang="fr">Âge 4 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">470</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">470</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 5 years</com:Name>
+        <com:Name xml:lang="fr">Âge 5 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">480</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">480</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 6 years</com:Name>
+        <com:Name xml:lang="fr">Âge 6 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">490</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">490</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 7 years</com:Name>
+        <com:Name xml:lang="fr">Âge 7 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">500</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">500</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 8 years</com:Name>
+        <com:Name xml:lang="fr">Âge 8 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y9">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">510</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">510</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 9 years</com:Name>
+        <com:Name xml:lang="fr">Âge 9 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y10">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">520</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">520</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 10 years</com:Name>
+        <com:Name xml:lang="fr">Âge 10 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y11">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">530</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">530</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 11 years</com:Name>
+        <com:Name xml:lang="fr">Âge 11 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y12">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">540</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">540</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 12 years</com:Name>
+        <com:Name xml:lang="fr">Âge 12 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y13">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">550</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">550</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 13 years</com:Name>
+        <com:Name xml:lang="fr">Âge 13 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y14">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">560</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">560</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 14 years</com:Name>
+        <com:Name xml:lang="fr">Âge 14 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y15">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">570</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">570</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 15 years</com:Name>
+        <com:Name xml:lang="fr">Âge 15 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y16">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">580</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">580</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 16 years</com:Name>
+        <com:Name xml:lang="fr">Âge 16 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y17">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">590</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">590</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 17 years</com:Name>
+        <com:Name xml:lang="fr">Âge 17 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y18">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">600</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">600</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 18 years</com:Name>
+        <com:Name xml:lang="fr">Âge 18 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y19">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">610</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">610</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 19 years</com:Name>
+        <com:Name xml:lang="fr">Âge 19 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y20">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">620</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">620</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 20 years</com:Name>
+        <com:Name xml:lang="fr">Âge 20 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y21">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">630</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">630</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 21 years</com:Name>
+        <com:Name xml:lang="fr">Âge 21 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y22">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">640</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">640</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 22 years</com:Name>
+        <com:Name xml:lang="fr">Âge 22 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y23">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">650</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">650</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 23 years</com:Name>
+        <com:Name xml:lang="fr">Âge 23 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y24">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">660</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">660</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 24 years</com:Name>
+        <com:Name xml:lang="fr">Âge 24 ans</com:Name>
+      </str:Code>
+      <str:Code id="Y25">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">670</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">670</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Age 25 years</com:Name>
+        <com:Name xml:lang="fr">Âge 25 ans</com:Name>
+      </str:Code>
+      </str:Codelist>
+    </str:Codelists>
+  </mes:Structures>
+</mes:Structure>
+

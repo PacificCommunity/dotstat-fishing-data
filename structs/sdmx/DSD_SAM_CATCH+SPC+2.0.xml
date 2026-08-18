@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>DSD_SAM_CATCH</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:DataStructures>
+      <str:DataStructure agencyID="SPC" id="DSD_SAM_CATCH" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.datastructure.DataStructure=SPC:DSD_SAM_CATCH(2.0)" version="2.0">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationTitle>urn:sdmx:org.sdmx.infomodel.metadatastructure.MetadataStructure=SPC:MSD_COM_GENERAL(1.0)</com:AnnotationTitle>
+            <com:AnnotationType>METADATA</com:AnnotationType>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">DSD for time based catch related fish stock assessment modelling dataflows</com:Name>
+        <com:Name xml:lang="fr">DSD pour les flux de données fondées sur la modélisation de l’évaluation des stocks de poisson en fonction des prises au fil du temps</com:Name>
+        <str:DataStructureComponents>
+          <str:DimensionList id="DimensionDescriptor">
+            <str:Dimension id="YEAR_MODEL" position="1">
+              <str:ConceptIdentity>
+                <Ref id="YEAR_MODEL" maintainableParentID="CS_FISHING" maintainableParentVersion="1.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_SAM_MODELLIN_YEARS" version="1.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String" minLength="4" maxLength="4"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:Dimension id="SPECIES" position="2">
+              <str:ConceptIdentity>
+                <Ref id="SPECIES" maintainableParentID="CS_FISHING" maintainableParentVersion="1.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_FISH_SPECIES" version="1.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:Dimension id="FREQ" position="3">
+              <str:ConceptIdentity>
+                <Ref id="FREQ" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_COM_FREQ" version="1.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:Dimension id="INDICATOR" position="4">
+              <str:ConceptIdentity>
+                <Ref id="INDICATOR" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_SAM_INDICATORS" version="2.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:Dimension id="AREA" position="5">
+              <str:ConceptIdentity>
+                <Ref id="GEO_AREA" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_SAM_AREAS" version="2.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:Dimension id="FISHERY" position="6">
+              <str:ConceptIdentity>
+                <Ref id="FISHERY" maintainableParentID="CS_FISHING" maintainableParentVersion="1.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_SAM_FISHERIES" version="1.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:Dimension id="AGE" position="7">
+              <str:ConceptIdentity>
+                <Ref id="AGE" maintainableParentID="CS_FISHING" maintainableParentVersion="1.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_SAM_AGE" version="2.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:Dimension id="SEX" position="8">
+              <str:ConceptIdentity>
+                <Ref id="SEX" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_COM_SEX" version="1.1" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:Dimension id="STAGE" position="9">
+              <str:ConceptIdentity>
+                <Ref id="STAGE" maintainableParentID="CS_FISHING" maintainableParentVersion="1.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_SAM_STAGE" version="1.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+            </str:Dimension>
+            <str:TimeDimension id="TIME_PERIOD" position="10">
+              <str:ConceptIdentity>
+                <Ref id="TIME_PERIOD" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:TextFormat textType="ObservationalTimePeriod"/>
+              </str:LocalRepresentation>
+            </str:TimeDimension>
+          </str:DimensionList>
+          <str:AttributeList id="AttributeDescriptor">
+            <str:Attribute id="COMMENT" assignmentStatus="Conditional">
+              <str:ConceptIdentity>
+                <Ref id="COMMENT" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:AttributeRelationship>
+                <str:PrimaryMeasure>
+                  <Ref id="OBS_VALUE"/>
+                </str:PrimaryMeasure>
+              </str:AttributeRelationship>
+            </str:Attribute>
+            <str:Attribute id="UNIT_MEASURE" assignmentStatus="Conditional">
+              <str:ConceptIdentity>
+                <Ref id="UNIT_MEASURE" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_SAM_UNIT_MEASURE" version="1.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+              <str:AttributeRelationship>
+                <str:Dimension>
+                  <Ref id="INDICATOR"/>
+                </str:Dimension>
+              </str:AttributeRelationship>
+            </str:Attribute>
+            <str:Attribute id="OBS_STATUS" assignmentStatus="Conditional">
+              <str:ConceptIdentity>
+                <Ref id="OBS_STATUS" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_COM_OBS_STATUS" version="1.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+              <str:AttributeRelationship>
+                <str:PrimaryMeasure>
+                  <Ref id="OBS_VALUE"/>
+                </str:PrimaryMeasure>
+              </str:AttributeRelationship>
+            </str:Attribute>
+            <str:Attribute id="ERROR_TYPE" assignmentStatus="Conditional">
+              <str:ConceptIdentity>
+                <Ref id="ERROR_TYPE" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:Enumeration>
+                  <Ref id="CL_ERROR_TYPE" version="1.0" agencyID="SPC" package="codelist" class="Codelist"/>
+                </str:Enumeration>
+                <str:EnumerationFormat textType="String"/>
+              </str:LocalRepresentation>
+              <str:AttributeRelationship>
+                <str:PrimaryMeasure>
+                  <Ref id="OBS_VALUE"/>
+                </str:PrimaryMeasure>
+              </str:AttributeRelationship>
+            </str:Attribute>
+            <str:Attribute id="ERROR_VAL" assignmentStatus="Conditional">
+              <str:ConceptIdentity>
+                <Ref id="ERROR_VAL" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:TextFormat textType="Double"/>
+              </str:LocalRepresentation>
+              <str:AttributeRelationship>
+                <str:PrimaryMeasure>
+                  <Ref id="OBS_VALUE"/>
+                </str:PrimaryMeasure>
+              </str:AttributeRelationship>
+            </str:Attribute>
+          </str:AttributeList>
+          <str:MeasureList id="MeasureDescriptor">
+            <str:PrimaryMeasure id="OBS_VALUE">
+              <str:ConceptIdentity>
+                <Ref id="OBS_VALUE" maintainableParentID="CS_COMMON" maintainableParentVersion="2.0" agencyID="SPC" package="conceptscheme" class="Concept"/>
+              </str:ConceptIdentity>
+              <str:LocalRepresentation>
+                <str:TextFormat textType="Double"/>
+              </str:LocalRepresentation>
+            </str:PrimaryMeasure>
+          </str:MeasureList>
+        </str:DataStructureComponents>
+      </str:DataStructure>
+    </str:DataStructures>
+  </mes:Structures>
+</mes:Structure>
+

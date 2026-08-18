@@ -1,0 +1,2392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>CL_SAM_FISHERIES</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:Codelists>
+      <str:Codelist agencyID="SPC" id="CL_SAM_FISHERIES" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SPC:CL_SAM_FISHERIES(1.0)" version="1.0">
+        <com:Name xml:lang="en">Codelist for fish stocktake assessment modelling fisheries</com:Name>
+        <com:Name xml:lang="fr">Liste de codes pour la modélisation visant à évaluer le bilan des stocks de poissons – Pêcheries</com:Name>
+      <str:Code id="2023_YFT">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">10</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">10</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Yellowfin Tuna Fisheries - 2023</com:Name>
+        <com:Name xml:lang="fr">Pêcheries de thon jaune – 2023</com:Name>
+      </str:Code>
+      <str:Code id="2023_BET">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">20</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">20</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Bigeye Tuna Fisheries - 2023</com:Name>
+        <com:Name xml:lang="fr">Pêcheries de thon obèse – 2023</com:Name>
+      </str:Code>
+      <str:Code id="2024_ALB">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">30</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">30</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Albacore Tuna Fisheries - 2024</com:Name>
+        <com:Name xml:lang="fr">Pêcheries de germon – 2024</com:Name>
+      </str:Code>
+      <str:Code id="2025_SKJ">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">40</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">40</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Skipjack Tuna Fisheries - 2025</com:Name>
+        <com:Name xml:lang="fr">Pêcheries de listao – 2025</com:Name>
+      </str:Code>
+      <str:Code id="2025_OCS">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">50</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">50</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Oceanic Whitetip Shark Fisheries - 2025</com:Name>
+        <com:Name xml:lang="fr">Pêcheries de requin océanique – 2025</com:Name>
+      </str:Code>
+      <str:Code id="2025_SWO">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">60</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">60</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Swordfish Fisheries - 2025</com:Name>
+        <com:Name xml:lang="fr">Pêcheries d’espadon – 2025</com:Name>
+      </str:Code>
+      <str:Code id="2023_BET_1_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">70</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">70</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 1 (1.LL.ALL.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 1 (1.LL.ALL.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_2_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">80</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">80</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 2 (2.LL.ALL.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 2 (2.LL.ALL.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_2_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">90</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">90</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 3 (3.LL.US.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 3 (3.LL.US.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_3_4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">100</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">100</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 4 (4.LL.ALL.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 4 (4.LL.ALL.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_3_5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">110</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">110</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 5 (5.LL.OS.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 5 (5.LL.OS.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">120</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">120</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 6 (6.LL.OS.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 6 (6.LL.OS.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">130</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">130</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 7 (7.LL.ALL.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 7 (7.LL.ALL.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_8_8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">140</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">140</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 8 (8.LL.ALL.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 8 (8.LL.ALL.8)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_4_9">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">150</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">150</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 9 (9.LL.ALL.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 9 (9.LL.ALL.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_5_10">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">160</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">160</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 10 (10.LL.AU.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 10 (10.LL.AU.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_5_11">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">170</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">170</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 11 (11.LL.ALL.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 11 (11.LL.ALL.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_6_12">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">180</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">180</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 12 (12.LL.ALL.6)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 12 (12.LL.ALL.6)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_3_13">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">190</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">190</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 13 (13.PS.ASS.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 13 (13.PS.ASS.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_3_14">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">200</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">200</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 14 (14.PS.UNA.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 14 (14.PS.UNA.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_4_15">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">210</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">210</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 15 (15.PS.ASS.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 15 (15.PS.ASS.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_4_16">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">220</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">220</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 16 (16.PS.UNA.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 16 (16.PS.UNA.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_17">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">230</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">230</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 17 (17.MISC.PH.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 17 (17.MISC.PH.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_18">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">240</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">240</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 18 (18.HL.PHID.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 18 (18.HL.PHID.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_1_19">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">250</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">250</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 19 (19.PS.JP.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 19 (19.PS.JP.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_1_20">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">260</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">260</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 20 (20.PL.JP.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 20 (20.PL.JP.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_3_21">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">270</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">270</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 21 (21.PL.ALL.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 21 (21.PL.ALL.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_8_22">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">280</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">280</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 22 (22.PL.ALL.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 22 (22.PL.ALL.8)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_23">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">290</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">290</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 23 (23.MISC.ID.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 23 (23.MISC.ID.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_24">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">300</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">300</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 24 (24.PS.PHID.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 24 (24.PS.PHID.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_8_25">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">310</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">310</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 25 (25.PS.ASS.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 25 (25.PS.ASS.8)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_8_26">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">320</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">320</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 26 (26.PS.UNA.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 26 (26.PS.UNA.8)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_9_27">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">330</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">330</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 27 (27.LL.AU.9)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 27 (27.LL.AU.9)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_28">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">340</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">340</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 28 (28.PL.ALL.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 28 (28.PL.ALL.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_9_29">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">350</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">350</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 29 (29.LL.ALL.9)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 29 (29.LL.ALL.9)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_30">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">360</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">360</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 30 (30.PS.ASS.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 30 (30.PS.ASS.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_31">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">370</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">370</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 31 (31.PS.UNA.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 31 (31.PS.UNA.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_32">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">380</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">380</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 32 (32.MISC.VN.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 32 (32.MISC.VN.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_1_33">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">390</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">390</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 33 (33.LL.IDX.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 33 (33.LL.IDX.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_2_34">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">400</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">400</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 34 (34.LL.IDX.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 34 (34.LL.IDX.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_3_35">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">410</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">410</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 35 (35.LL.IDX.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 35 (35.LL.IDX.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_4_36">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">420</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">420</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 36 (36.LL.IDX.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 36 (36.LL.IDX.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_5_37">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">430</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">430</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 37 (37.LL.IDX.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 37 (37.LL.IDX.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_6_38">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">440</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">440</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 38 (38.LL.IDX.6)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 38 (38.LL.IDX.6)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_7_39">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">450</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">450</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 39 (39.LL.IDX.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 39 (39.LL.IDX.7)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_8_40">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">460</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">460</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 40 (40.LL.IDX.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 40 (40.LL.IDX.8)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_BET_9_41">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">470</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">470</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 41 (41.LL.IDX.9)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 41 (41.LL.IDX.9)</com:Name>
+        <str:Parent>
+          <Ref id="2023_BET"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_1_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">480</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">480</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 1 (1.LL.ALL.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 1 (1.LL.ALL.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_1_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">490</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">490</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 2 (2.LL.ALL.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 2 (2.LL.ALL.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_1_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">500</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">500</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 3 (3.LL.US.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 3 (3.LL.US.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">510</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">510</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 4 (4.LL.ALL.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 4 (4.LL.ALL.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">520</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">520</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 5 (5.LL.OS.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 5 (5.LL.OS.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">530</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">530</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 6 (6.LL.OS.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 6 (6.LL.OS.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">540</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">540</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 7 (7.LL.ALL.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 7 (7.LL.ALL.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_3_8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">550</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">550</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 8 (8.LL.ALL.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 8 (8.LL.ALL.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_9">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">560</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">560</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 9 (9.LL.ALL.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 9 (9.LL.ALL.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_5_10">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">570</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">570</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 10 (10.LL.AU.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 10 (10.LL.AU.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_5_11">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">580</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">580</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 11 (11.LL.ALL.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 11 (11.LL.ALL.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_5_12">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">590</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">590</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 12 (12.LL.ALL.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 12 (12.LL.ALL.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_13">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">600</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">600</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 13 (13.PS.ASS.4a)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 13 (13.PS.ASS.4a)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_14">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">610</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">610</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 14 (14.PS.UNA.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 14 (14.PS.UNA.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_15">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">620</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">620</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 15 (15.PS.ASS.4b)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 15 (15.PS.ASS.4b)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_16">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">630</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">630</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 16 (16.PS.UNA.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 16 (16.PS.UNA.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_17">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">640</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">640</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 17 (17.MISC.PH.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 17 (17.MISC.PH.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_18">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">650</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">650</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 18 (18.HL.PHID.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 18 (18.HL.PHID.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_1_19">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">660</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">660</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 19 (19.PS.JP.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 19 (19.PS.JP.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_1_20">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">670</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">670</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 20 (20.PL.JP.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 20 (20.PL.JP.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_21">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">680</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">680</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 21 (21.PL.ALL.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 21 (21.PL.ALL.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_3_22">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">690</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">690</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 22 (22.PL.ALL.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 22 (22.PL.ALL.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_23">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">700</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">700</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 23 (23.MISC.ID.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 23 (23.MISC.ID.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_24">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">710</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">710</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 24 (24.PS.PHID.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 24 (24.PS.PHID.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_3_25">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">720</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">720</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 25 (25.PS.ASS.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 25 (25.PS.ASS.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_3_26">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">730</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">730</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 26 (26.PS.UNA.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 26 (26.PS.UNA.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_5_27">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">740</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">740</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 27 (27.LL.AU.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 27 (27.LL.AU.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_28">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">750</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">750</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 28 (28.PL.ALL.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 28 (28.PL.ALL.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_5_29">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">760</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">760</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 29 (29.LL.ALL.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 29 (29.LL.ALL.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_30">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">770</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">770</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 30 (30.PS.ASS.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 30 (30.PS.ASS.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_31">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">780</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">780</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 31 (31.PS.UNA.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 31 (31.PS.UNA.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_32">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">790</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">790</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 32 (32.MISC.VN.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 32 (32.MISC.VN.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_1_33">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">800</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">800</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 33 (33.LL.IDX.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 33 (33.LL.IDX.1)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_2_34">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">810</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">810</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 34 (34.LL.IDX.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 34 (34.LL.IDX.2)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_3_35">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">820</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">820</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 35 (35.LL.IDX.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 35 (35.LL.IDX.3)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_4_36">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">830</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">830</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 36 (36.LL.IDX.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 36 (36.LL.IDX.4)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2023_YFT_5_37">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">840</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">840</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 37 (37.LL.IDX.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 37 (37.LL.IDX.5)</com:Name>
+        <str:Parent>
+          <Ref id="2023_YFT"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">850</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">850</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 1 (1.LL.DWFN.1a)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 1 (1.LL.DWFN.1a)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">860</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">860</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 2 (2.LL.DWFN.1b)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 2 (2.LL.DWFN.1b)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">870</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">870</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 3 (3.LL.DWFN.1c)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 3 (3.LL.DWFN.1c)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">880</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">880</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 4 (4.LL.DWFN.1d)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 4 (4.LL.DWFN.1d)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">890</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">890</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 5 (5.LL.PICT.1ab)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 5 (5.LL.PICT.1ab)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">900</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">900</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 6 (6.LL.PICT.1ab)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 6 (6.LL.PICT.1ab)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">910</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">910</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 7 (7.LL.AZ.1ab)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 7 (7.LL.AZ.1ab)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">920</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">920</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 8 (8.LL.DWFN.1cd)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 8 (8.LL.DWFN.1cd)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_9">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">930</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">930</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 9 (9.LL.PICT.1cd)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 9 (9.LL.PICT.1cd)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_10">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">940</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">940</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 10 (10.LL.AZ.1cd)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 10 (10.LL.AZ.1cd)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_11">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">950</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">950</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 11 (11.TR.ALL1c)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 11 (11.TR.ALL1c)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_12">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">960</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">960</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 12 (12.TR.All.1d)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 12 (12.TR.All.1d)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_13">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">970</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">970</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 13 (13.DN.All.1cd)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 13 (13.DN.All.1cd)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_2_14">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">980</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">980</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 14 (14.LL.EPO.2a)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 14 (14.LL.EPO.2a)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_2_15">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">990</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">990</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 15 (15.LL.EPO.2b)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 15 (15.LL.EPO.2b)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_2_16">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1000</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1000</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 16 (16.LL.EPO.2c)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 16 (16.LL.EPO.2c)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_2_17">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1010</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1010</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 17 (17.TR.EPO.2abc)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 17 (17.TR.EPO.2abc)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_18">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1020</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1020</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 18 (18.L.INDEX.1abcd)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 18 (18.L.INDEX.1abcd)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_1_19">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1030</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1030</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 19 (19.TR.INDEX.1ef)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 19 (19.TR.INDEX.1ef)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2024_ALB_2_20">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1040</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1040</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 20 (20.L.INDEX.2abc)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 20 (20.L.INDEX.2abc)</com:Name>
+        <str:Parent>
+          <Ref id="2024_ALB"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_OCS_1_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1050</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1050</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 1 (F_NonTarLL)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 1 (F_NonTarLL)</com:Name>
+        <str:Parent>
+          <Ref id="2025_OCS"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_OCS_1_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1060</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1060</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 2 (F_AssoPS)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 2 (F_AssoPS)</com:Name>
+        <str:Parent>
+          <Ref id="2025_OCS"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_OCS_1_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1070</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1070</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 3 (F_UnAssoPS)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 3 (F_UnAssoPS)</com:Name>
+        <str:Parent>
+          <Ref id="2025_OCS"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_1_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1080</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1080</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 1 (1.PL.ALL.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 1 (1.PL.ALL.1)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_1_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1090</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1090</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 2 (2.PS.ALL.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 2 (2.PS.ALL.1)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_1_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1100</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1100</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 3 (3.LL.ALL.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 3 (3.LL.ALL.1)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_2_4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1110</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1110</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 4 (4.PL.ALL.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 4 (4.PL.ALL.2)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_2_5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1120</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1120</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 5 (5.PS.ALL.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 5 (5.PS.ALL.2)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_2_6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1130</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1130</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 6 (6.LL.ALL.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 6 (6.LL.ALL.2)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_3_7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1140</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1140</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 7 (7.PL.ALL.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 7 (7.PL.ALL.3)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_3_8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1150</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1150</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 8 (8.PS.ALL.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 8 (8.PS.ALL.3)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_3_9">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1160</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1160</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 9 (9.LL.ALL.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 9 (9.LL.ALL.3)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_10">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1170</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1170</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 10 (10.Z.PH.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 10 (10.Z.PH.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_11">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1180</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1180</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 11 (11.Z.ID.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 11 (11.Z.ID.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_12">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1190</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1190</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 12 (12.S.PH.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 12 (12.S.PH.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_13">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1200</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1200</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 13 (13.S.ID.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 13 (13.S.ID.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_14">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1210</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1210</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 14 (14.PL.ALL.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 14 (14.PL.ALL.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_15">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1220</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1220</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 15 (15.SA.DW.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 15 (15.SA.DW.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_16">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1230</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1230</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 16 (16.SU.DW.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 16 (16.SU.DW.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_17">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1240</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1240</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 17 (17.Z.VN.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 17 (17.Z.VN.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_18">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1250</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1250</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 18 (18.LL.ALL.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 18 (18.LL.ALL.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_6_19">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1260</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1260</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 19 (19.PL.ALL.6)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 19 (19.PL.ALL.6)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_6_20">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1270</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1270</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 20 (20.SA.ALL.6)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 20 (20.SA.ALL.6)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_6_21">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1280</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1280</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 21 (21.SU.ALL.6)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 21 (21.SU.ALL.6)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_6_22">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1290</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1290</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 22 (22.LL.ALL.6)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 22 (22.LL.ALL.6)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_4_23">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1300</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1300</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 23 (23.PL.ALL.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 23 (23.PL.ALL.4)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_4_24">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1310</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1310</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 24 (24.LL.ALL.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 24 (24.LL.ALL.4)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_7_25">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1320</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1320</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 25 (25.PL.ALL.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 25 (25.PL.ALL.7)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_7_26">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1330</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1330</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 26 (26.SA.ALL.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 26 (26.SA.ALL.7)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_7_27">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1340</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1340</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 27 (27.SU.ALL.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 27 (27.SU.ALL.7)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_7_28">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1350</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1350</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 28 (28.LL.ALL.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 28 (28.LL.ALL.7)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_8_29">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1360</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1360</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 29 (29.PL.ALL.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 29 (29.PL.ALL.8)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_8_30">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1370</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1370</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 30 (30.SA.ALL.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 30 (30.SA.ALL.8)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_8_31">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1380</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1380</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 31 (31.SU.ALL.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 31 (31.SU.ALL.8)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_8_32">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1390</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1390</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 32 (32.LL.ALL.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 32 (32.LL.ALL.8)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_1_33">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1400</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1400</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 33 (33.PL.INDEX.ALL.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 33 (33.PL.INDEX.ALL.1)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_2_34">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1410</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1410</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 34 (34.PL.INDEX.ALL.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 34 (34.PL.INDEX.ALL.2)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_3_35">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1420</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1420</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 35 (35.PL.INDEX.ALL.3)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 35 (35.PL.INDEX.ALL.3)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_4_36">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1430</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1430</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 36 (36.PL.INDEX.ALL.4)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 36 (36.PL.INDEX.ALL.4)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_5_37">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1440</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1440</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 37 (37.PS.INDEX.PH.5)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 37 (37.PS.INDEX.PH.5)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_7_38">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1450</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1450</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 38 (38.PL.INDEX.ALL.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 38 (38.PL.INDEX.ALL.7)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_8_39">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1460</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1460</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 39 (39.PL.INDEX.ALL.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 39 (39.PL.INDEX.ALL.8)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_6_40">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1470</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1470</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 40 (40.PS.INDEX.ALL.6)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 40 (40.PS.INDEX.ALL.6)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_7_41">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1480</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1480</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 41 (41.PS.INDEX.ALL.7)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 41 (41.PS.INDEX.ALL.7)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SKJ_8_42">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1490</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1490</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 42 (42.PS.INDEX.ALL.8)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 42 (42.PS.INDEX.ALL.8)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SKJ"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_1">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1500</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1500</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 1 (01.DW.1N)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 1 (01.DW.1N)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_2">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1510</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1510</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 2 (02.DW.1C)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 2 (02.DW.1C)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_3">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1520</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1520</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 3 (03.DW.1S)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 3 (03.DW.1S)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_4">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1530</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1530</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 4 (04.AU.1N)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 4 (04.AU.1N)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_5">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1540</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1540</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 5 (05.AU.1C)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 5 (05.AU.1C)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_6">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1550</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1550</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 6 (06.AU.1S)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 6 (06.AU.1S)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_7">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1560</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1560</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 7 (07.EU.1C)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 7 (07.EU.1C)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_8">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1570</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1570</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 8 (08.PICT.1N)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 8 (08.PICT.1N)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_9">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1580</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1580</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 9 (09.PICT.1C)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 9 (09.PICT.1C)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_10">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1590</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1590</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 10 (10.DW.2N)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 10 (10.DW.2N)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_11">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1600</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1600</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 11 (11.DW.2C)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 11 (11.DW.2C)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_12">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1610</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1610</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 12 (12.DW.2S)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 12 (12.DW.2S)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_13">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1620</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1620</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 13 (13.NZ.2C)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 13 (13.NZ.2C)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_14">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1630</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1630</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 14 (14.NZ.2S)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 14 (14.NZ.2S)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_15">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1640</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1640</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 15 (15.EU.2N)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 15 (15.EU.2N)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_16">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1650</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1650</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 16 (16.EU.2C)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 16 (16.EU.2C)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_17">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1660</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1660</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 17 (17.EU.2S)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 17 (17.EU.2S)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_18">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1670</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1670</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 18 (18.PICT.2N)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 18 (18.PICT.2N)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_19">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1680</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1680</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 19 (19.PICT.2C)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 19 (19.PICT.2C)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_1_20">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1690</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1690</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 20 (20.IDX.AU.1)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 20 (20.IDX.AU.1)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="2025_SWO_2_21">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1700</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1700</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishery 21 (21.IDX.NZ.2)</com:Name>
+        <com:Name xml:lang="fr">Pêcherie 21 (21.IDX.NZ.2)</com:Name>
+        <str:Parent>
+          <Ref id="2025_SWO"/>
+        </str:Parent>
+      </str:Code>
+      <str:Code id="_T">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">1710</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">1710</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Total</com:Name>
+        <com:Name xml:lang="fr">Total</com:Name>
+      </str:Code>
+      </str:Codelist>
+    </str:Codelists>
+  </mes:Structures>
+</mes:Structure>
+

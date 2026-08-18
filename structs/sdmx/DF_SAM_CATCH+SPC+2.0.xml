@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>DF_SAM_CATCH</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:Dataflows>
+      <str:Dataflow agencyID="SPC" id="DF_SAM_CATCH" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.datastructure.Dataflow=SPC:DF_SAM_CATCH(2.0)" version="2.0">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>NonProductionDataflow</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">true</com:AnnotationText>
+          </com:Annotation>
+          <com:Annotation>
+            <com:AnnotationTitle>YEAR_MODEL=2023+2024+2025,FREQ=A,AREA=_T,FISHERY=_T,AGE=_T,SEX=_T,STAGE=_T</com:AnnotationTitle>
+            <com:AnnotationType>DEFAULT</com:AnnotationType>
+          </com:Annotation>
+          <com:Annotation>
+            <com:AnnotationTitle>TIME_PERIOD</com:AnnotationTitle>
+            <com:AnnotationType>LAYOUT_COLUMN</com:AnnotationType>
+          </com:Annotation>
+          <com:Annotation>
+            <com:AnnotationTitle>SPECIES</com:AnnotationTitle>
+            <com:AnnotationType>LAYOUT_ROW_SECTION</com:AnnotationType>
+          </com:Annotation>
+          <com:Annotation>
+            <com:AnnotationTitle>INDICATOR</com:AnnotationTitle>
+            <com:AnnotationType>LAYOUT_ROW</com:AnnotationType>
+          </com:Annotation>
+          <com:Annotation>
+            <com:AnnotationType>LAYOUT_TIME_PERIOD_DESC</com:AnnotationType>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fish stock assessment of Tuna, Billfish and Sharks in the Pacific Ocean</com:Name>
+        <com:Name xml:lang="fr">Évaluation des stocks de thon, de poisson à rostre et de requins dans l’océan Pacifique</com:Name>
+        <com:Description xml:lang="en">Estimated population dynamics from stock assessment models for tuna, billfish and sharks in the Pacific Ocean, including the Western and Central Pacific.
+
+Six assessments are included: yellowfin tuna (2023), bigeye tuna (2023), South Pacific albacore (2024) and skipjack tuna (2025), assessed with MULTIFAN-CL; and oceanic whitetip shark (2025) and Southwest Pacific swordfish (2025), assessed with Stock Synthesis. Each was published by the Pacific Community's Oceanic Fisheries Programme or, for oceanic whitetip shark, by Dragonfly Data Science, and presented to the WCPFC Scientific Committee. Source model outputs are the TAF exports of the ofp-sam-*-diagnostic repositories on GitHub.
+
+Indicators cover spawning and total biomass, biomass in the absence of fishing, depletion, recruitment, numbers at age, fishing mortality, catch, and observed and predicted CPUE indices, together with ratios to MSY-based reference points where the assessment reports them. Eight indicators are common to all six assessments; the remainder reflect what each software package produces.
+
+IMPORTANT. These are outputs of the diagnostic model, the single reference run underpinning each assessment report. Management advice rests on an uncertainty grid or model ensemble, not on this run. The ensembles do not carry full time series, so the diagnostic model is the only complete source, but stock status must not be derived from these figures: a depletion value here will not match a published stock status figure, and that is expected.
+
+Reading the dimensions. AREA and FISHERY codes are scoped to their assessment, because region and fishery numbering means different things in different models; the total code covers the whole stock. AGE codes carry their unit, Q for quarters and Y for years, since assessments do not index age the same way. SEX is disaggregated only for the Stock Synthesis assessments; the MULTIFAN-CL models are single-sex, so the total code there reflects model structure rather than missing data. Counts are harmonised to individuals across all assessments. Where an observed index carries a standard error, it is attached to the observation through ERROR_TYPE and ERROR_VAL rather than as a separate series.</com:Description>
+        <com:Description xml:lang="fr">Dynamique des populations estimée à partir des modèles d’évaluation des stocks de thon, de poisson à rostre et de requins dans l’océan Pacifique, y compris le Pacifique occidental et central.
+
+Six évaluations sont incluses : thon jaune (2023), thon obèse (2023), germon du Pacifique Sud (2024) et listao (2025), évalués avec MULTIFAN-CL ; requin océanique (2025) et espadon du Pacifique Sud-Ouest (2025), évalués avec Stock Synthesis. Chacune a été produite par le Programme pêche hauturière de la Communauté du Pacifique ou, pour le requin océanique, par Dragonfly Data Science, et présentée au Comité scientifique de la WCPFC. Les données sources sont les exports TAF des dépôts ofp-sam-*-diagnostic sur GitHub.
+
+Les indicateurs couvrent la biomasse féconde et totale, la biomasse en l’absence de pêche, le taux d’épuisement, le recrutement, le nombre d’individus par âge, la mortalité par pêche, les prises, ainsi que les indices de CPUE observés et prévus, avec les rapports aux points de référence fondés sur le RMD lorsque l’évaluation les publie. Huit indicateurs sont communs aux six évaluations ; les autres dépendent du logiciel utilisé.
+
+IMPORTANT. Il s’agit des sorties du modèle de diagnostic, l’unique modèle de référence sur lequel s’appuie chaque rapport d’évaluation. Les avis de gestion reposent sur une grille d’incertitude ou un ensemble de modèles, et non sur ce seul modèle. Les ensembles ne produisent pas de séries temporelles complètes ; le modèle de diagnostic en est donc la seule source complète, mais l’état des stocks ne doit pas être déduit de ces chiffres.
+
+Lecture des dimensions. Les codes AREA et FISHERY sont propres à chaque évaluation, la numérotation des zones et des pêcheries n’ayant pas le même sens d’un modèle à l’autre ; le code de total couvre l’ensemble du stock. Les codes AGE portent leur unité, Q pour les trimestres et Y pour les années. La ventilation par sexe n’existe que pour les évaluations Stock Synthesis ; les modèles MULTIFAN-CL sont non sexués. Les effectifs sont harmonisés en nombre d’individus. L’erreur type d’un indice observé est portée par les attributs ERROR_TYPE et ERROR_VAL.</com:Description>
+        <str:Structure>
+          <Ref id="DSD_SAM_CATCH" version="2.0" agencyID="SPC" package="datastructure" class="DataStructure"/>
+        </str:Structure>
+      </str:Dataflow>
+    </str:Dataflows>
+  </mes:Structures>
+</mes:Structure>
+

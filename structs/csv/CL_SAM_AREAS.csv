@@ -1,0 +1,33 @@
+id,name_en,name_fr,description,parent
+2023_YFT,Yellowfin Tuna modelling areas 2023,"Zones de modélisation du thon jaune, 2023",,
+2023_BET,Bigeye Tuna modelling areas 2023,"Zones de modélisation du thon obèse, 2023",,
+2024_ALB,Albacore Tuna modelling areas 2024,"Zones de modélisation du germon, 2024",,
+2025_SKJ,Skipjack Tuna modelling areas 2025,"Zones de modélisation du listao, 2025",,
+2025_SWO,Swordfish modelling areas 2025,"Zones de modélisation de l’espadon, 2025",,
+2023_BET_1,Area 1 (2023 - BET),Zone 1 (2023 – Thon obèse),,2023_BET
+2023_BET_2,Area 2 (2023 - BET),Zone 2 (2023 – Thon obèse),,2023_BET
+2023_BET_3,Area 3 (2023 - BET),Zone 3 (2023 – Thon obèse),,2023_BET
+2023_BET_4,Area 4 (2023 - BET),Zone 4 (2023 – Thon obèse),,2023_BET
+2023_BET_5,Area 5 (2023 - BET),Zone 5 (2023 – Thon obèse),,2023_BET
+2023_BET_6,Area 6 (2023 - BET),Zone 6 (2023 – Thon obèse),,2023_BET
+2023_BET_7,Area 7 (2023 - BET),Zone 7 (2023 – Thon obèse),,2023_BET
+2023_BET_8,Area 8 (2023 - BET),Zone 8 (2023 – Thon obèse),,2023_BET
+2023_BET_9,Area 9 (2023 - BET),Zone 9 (2023 – Thon obèse),,2023_BET
+2023_YFT_1,Area 1 (2023 - YFT),Zone 1 (2023 – Thon jaune),,2023_YFT
+2023_YFT_2,Area 2 (2023 - YFT),Zone 2 (2023 – Thon jaune),,2023_YFT
+2023_YFT_3,Area 3 (2023 - YFT),Zone 3 (2023 – Thon jaune),,2023_YFT
+2023_YFT_4,Area 4 (2023 - YFT),Zone 4 (2023 – Thon jaune),,2023_YFT
+2023_YFT_5,Area 5 (2023 - YFT),Zone 5 (2023 – Thon jaune),,2023_YFT
+2024_ALB_1,Area 1 (2024 - ALB),Zone 1 (2024 – Germon),,2024_ALB
+2024_ALB_2,Area 2 (2024 - ALB),Zone 2 (2024 – Germon),,2024_ALB
+2025_SKJ_1,Area 1 (2025 - SKJ),Zone 1 (2025 – Listao),,2025_SKJ
+2025_SKJ_2,Area 2 (2025 - SKJ),Zone 2 (2025 – Listao),,2025_SKJ
+2025_SKJ_3,Area 3 (2025 - SKJ),Zone 3 (2025 – Listao),,2025_SKJ
+2025_SKJ_4,Area 4 (2025 - SKJ),Zone 4 (2025 – Listao),,2025_SKJ
+2025_SKJ_5,Area 5 (2025 - SKJ),Zone 5 (2025 – Listao),,2025_SKJ
+2025_SKJ_6,Area 6 (2025 - SKJ),Zone 6 (2025 – Listao),,2025_SKJ
+2025_SKJ_7,Area 7 (2025 - SKJ),Zone 7 (2025 – Listao),,2025_SKJ
+2025_SKJ_8,Area 8 (2025 - SKJ),Zone 8 (2025 – Listao),,2025_SKJ
+2025_SWO_1,Area 1 (2025 - SWO),Zone 1 (2025 – Espadon),,2025_SWO
+2025_SWO_2,Area 2 (2025 - SWO),Zone 2 (2025 – Espadon),,2025_SWO
+_T,Total,Total,,

@@ -1,0 +1,7 @@
+id,name_en,name_fr,description,parent
+T,tonnes,tonnes,,
+Q,model quantity,quantité dans le modèle,,
+I,instantaneous rate,taux instantané,,
+NI,number of individuals,nombre d’individus,,
+NR,number of recruits,nombre de recrues,,
+R,ratio,ratio,,

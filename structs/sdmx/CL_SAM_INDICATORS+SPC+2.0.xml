@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mes:Structure xmlns:com="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common" xmlns:mes="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:str="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure">
+  <mes:Header>
+    <mes:ID>CL_SAM_INDICATORS</mes:ID>
+    <mes:Test>false</mes:Test>
+    <mes:Prepared>2026-07-27T00:00:00.000Z</mes:Prepared>
+    <mes:Sender id="SPC"/>
+    <mes:Receiver id="UKN"/>
+  </mes:Header>
+  <mes:Structures>
+    <str:Codelists>
+      <str:Codelist agencyID="SPC" id="CL_SAM_INDICATORS" isFinal="false" urn="urn:sdmx:org.sdmx.infomodel.codelist.Codelist=SPC:CL_SAM_INDICATORS(2.0)" version="2.0">
+        <com:Name xml:lang="en">Codelist for fish stocktake assessment modelling indicators</com:Name>
+        <com:Name xml:lang="fr">Liste de codes pour la modélisation visant à évaluer le bilan des stocks de poissons – Indicateurs</com:Name>
+      <str:Code id="sb">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">10</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">10</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Spawning biomass</com:Name>
+        <com:Name xml:lang="fr">Biomasse féconde</com:Name>
+        <com:Description xml:lang="en">Model-estimated biomass of individuals capable of reproduction.</com:Description>
+        <com:Description xml:lang="fr">Biomasse des individus capables de se reproduire, estimée par le modèle.</com:Description>
+      </str:Code>
+      <str:Code id="tb">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">20</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">20</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Total biomass</com:Name>
+        <com:Name xml:lang="fr">Biomasse totale</com:Name>
+        <com:Description xml:lang="en">Model-estimated biomass of the whole population, all ages and both sexes.</com:Description>
+        <com:Description xml:lang="fr">Biomasse de l’ensemble de la population, tous âges et les deux sexes, estimée par le modèle.</com:Description>
+      </str:Code>
+      <str:Code id="sbf0">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">30</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">30</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Spawning biomass in the absence of fishing</com:Name>
+        <com:Name xml:lang="fr">Biomasse féconde en l’absence de toute pêche</com:Name>
+        <com:Description xml:lang="en">Spawning biomass the model estimates for the same year had the stock never been fished. This baseline moves from year to year with recruitment.</com:Description>
+        <com:Description xml:lang="fr">Biomasse féconde estimée par le modèle pour la même année en l’absence de toute pêche. Cette référence varie d’une année à l’autre selon le recrutement.</com:Description>
+      </str:Code>
+      <str:Code id="catch">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">40</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">40</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Catch (model estimate)</com:Name>
+        <com:Name xml:lang="fr">Prise (estimation du modèle)</com:Name>
+        <com:Description xml:lang="en">Catch as estimated by the stock assessment model. These are model outputs and can differ from the official catch statistics compiled from logbooks, which are published by WCPFC at https://www.wcpfc.int/scientific-data</com:Description>
+        <com:Description xml:lang="fr">Prise estimée par le modèle d’évaluation des stocks. Il s’agit de résultats de modélisation, qui peuvent différer des statistiques officielles de capture établies à partir des livres de bord et publiées par la WCPFC à l’adresse https://www.wcpfc.int/scientific-data</com:Description>
+      </str:Code>
+      <str:Code id="obs">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">50</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">50</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Observed catch rate</com:Name>
+        <com:Name xml:lang="fr">Taux de capture observé</com:Name>
+        <com:Description xml:lang="en">Observed CPUE index, catch per unit of fishing effort, as supplied to the model. Each value carries a standard error in ERROR_VAL.</com:Description>
+        <com:Description xml:lang="fr">Indice de CPUE observé, capture par unité d’effort de pêche, tel que fourni au modèle. Chaque valeur est accompagnée d’une erreur type dans ERROR_VAL.</com:Description>
+      </str:Code>
+      <str:Code id="pred">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">60</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">60</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Predicted catch rate</com:Name>
+        <com:Name xml:lang="fr">Taux de capture prévu</com:Name>
+        <com:Description xml:lang="en">Model-predicted CPUE index, catch per unit of fishing effort. The model’s fit to the observed index.</com:Description>
+        <com:Description xml:lang="fr">Indice de CPUE prédit par le modèle, capture par unité d’effort de pêche. Ajustement du modèle à l’indice observé.</com:Description>
+      </str:Code>
+      <str:Code id="f">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">70</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">70</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishing mortality</com:Name>
+        <com:Name xml:lang="fr">Mortalité par pêche</com:Name>
+        <com:Description xml:lang="en">Model-estimated instantaneous fishing mortality rate. A rate rather than a quantity, so it is never summed across sexes, areas or fisheries.</com:Description>
+        <com:Description xml:lang="fr">Taux instantané de mortalité par pêche estimé par le modèle. S’agissant d’un taux et non d’une quantité, il n’est jamais additionné entre sexes, zones ou pêcheries.</com:Description>
+      </str:Code>
+      <str:Code id="n">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">80</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">80</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Numbers at age</com:Name>
+        <com:Name xml:lang="fr">Nombre d’individus en fonction de l’âge</com:Name>
+        <com:Description xml:lang="en">Model-estimated number of individuals by age class, in individuals. Stock Synthesis assessments report thousands and are converted on ingestion.</com:Description>
+        <com:Description xml:lang="fr">Nombre d’individus par classe d’âge estimé par le modèle, exprimé en individus. Les évaluations Stock Synthesis les déclarent en milliers et sont converties lors de l’intégration.</com:Description>
+      </str:Code>
+      <str:Code id="rec">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">90</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">90</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Recruitment</com:Name>
+        <com:Name xml:lang="fr">Recrutement</com:Name>
+        <com:Description xml:lang="en">Model-estimated number of individuals entering the population each period, at the youngest age the model tracks.</com:Description>
+        <com:Description xml:lang="fr">Nombre d’individus entrant dans la population à chaque période, au plus jeune âge suivi par le modèle, estimé par le modèle.</com:Description>
+      </str:Code>
+      <str:Code id="dep">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">100</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">100</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Depletion ratio sb/sbf0</com:Name>
+        <com:Name xml:lang="fr">Taux d’épuisement Bf/BfF=0</com:Name>
+        <com:Description xml:lang="en">Spawning biomass relative to the spawning biomass estimated for the same year with no fishing. The denominator moves from year to year with recruitment. Not comparable with dep_sb0.</com:Description>
+        <com:Description xml:lang="fr">Biomasse féconde rapportée à la biomasse féconde estimée pour la même année en l’absence de pêche. Le dénominateur varie d’une année à l’autre selon le recrutement. Non comparable à dep_sb0.</com:Description>
+      </str:Code>
+      <str:Code id="sb_sbmsy">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">110</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">110</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Spawning biomass relative to SBmsy</com:Name>
+        <com:Name xml:lang="fr">Biomasse féconde rapportée à SBmsy</com:Name>
+        <com:Description xml:lang="en">Spawning biomass relative to the spawning biomass that would support maximum sustainable yield.</com:Description>
+        <com:Description xml:lang="fr">Biomasse féconde rapportée à la biomasse féconde permettant le rendement maximal durable.</com:Description>
+      </str:Code>
+      <str:Code id="f_fmsy">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">120</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">120</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Fishing mortality relative to Fmsy</com:Name>
+        <com:Name xml:lang="fr">Mortalité par pêche rapportée à Fmsy</com:Name>
+        <com:Description xml:lang="en">Fishing mortality relative to the fishing mortality that would produce maximum sustainable yield.</com:Description>
+        <com:Description xml:lang="fr">Mortalité par pêche rapportée à la mortalité par pêche produisant le rendement maximal durable.</com:Description>
+      </str:Code>
+      <str:Code id="dep_sb0">
+        <com:Annotations>
+          <com:Annotation>
+            <com:AnnotationType>ORDER</com:AnnotationType>
+            <com:AnnotationText xml:lang="en">130</com:AnnotationText>
+            <com:AnnotationText xml:lang="fr">130</com:AnnotationText>
+          </com:Annotation>
+        </com:Annotations>
+        <com:Name xml:lang="en">Depletion ratio sb/sb0</com:Name>
+        <com:Name xml:lang="fr">Taux d’épuisement Bf/Bf0</com:Name>
+        <com:Description xml:lang="en">Spawning biomass relative to the static unfished equilibrium, a constant baseline. Measured differently from dep, whose baseline moves year to year, and the two must not be compared.</com:Description>
+        <com:Description xml:lang="fr">Biomasse féconde rapportée à l’équilibre statique en l’absence de pêche, référence constante. Mesure différente de dep, dont la référence varie d’une année à l’autre; les deux ne doivent pas être comparées.</com:Description>
+      </str:Code>
+      </str:Codelist>
+    </str:Codelists>
+  </mes:Structures>
+</mes:Structure>
+
